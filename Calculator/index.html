@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-tap-highlight-color: transparent;
+        }
+        .calculator-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-gap: 1rem;
+        }
+        .btn {
+            transition: background-color 0.2s ease, transform 0.1s ease;
+        }
+        .btn:active {
+            transform: scale(0.95);
+        }
+        .col-span-2 {
+            grid-column: span 2;
+        }
+        #display {
+            word-wrap: break-word;
+            word-break: break-all;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 dark:bg-gray-900 flex items-center justify-center min-h-screen">
+
+    <div class="w-full max-w-sm mx-auto bg-white dark:bg-gray-800 rounded-2xl shadow-2xl p-6">
+        <div class="bg-gray-200 dark:bg-gray-700 rounded-lg p-4 mb-6 text-right">
+            <div id="display" class="text-4xl lg:text-5xl font-bold text-gray-800 dark:text-gray-100 h-20 flex items-end justify-end">0</div>
+        </div>
+
+        <div class="calculator-grid">
+            <button onclick="clearDisplay()" class="btn text-2xl bg-red-400 hover:bg-red-500 text-white font-bold py-4 rounded-lg">C</button>
+            <button onclick="appendCharacter('/')" class="btn text-2xl bg-gray-300 dark:bg-gray-600 hover:bg-gray-400 dark:hover:bg-gray-500 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">/</button>
+            <button onclick="appendCharacter('*')" class="btn text-2xl bg-gray-300 dark:bg-gray-600 hover:bg-gray-400 dark:hover:bg-gray-500 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">*</button>
+            <button onclick="deleteLast()" class="btn text-2xl bg-gray-300 dark:bg-gray-600 hover:bg-gray-400 dark:hover:bg-gray-500 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">DEL</button>
+
+            <button onclick="appendCharacter('7')" class="btn text-2xl bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">7</button>
+            <button onclick="appendCharacter('8')" class="btn text-2xl bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">8</button>
+            <button onclick="appendCharacter('9')" class="btn text-2xl bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">9</button>
+            <button onclick="appendCharacter('-')" class="btn text-2xl bg-gray-300 dark:bg-gray-600 hover:bg-gray-400 dark:hover:bg-gray-500 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">-</button>
+
+            <button onclick="appendCharacter('4')" class="btn text-2xl bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">4</button>
+            <button onclick="appendCharacter('5')" class="btn text-2xl bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">5</button>
+            <button onclick="appendCharacter('6')" class="btn text-2xl bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">6</button>
+            <button onclick="appendCharacter('+')" class="btn text-2xl bg-gray-300 dark:bg-gray-600 hover:bg-gray-400 dark:hover:bg-gray-500 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">+</button>
+
+            <button onclick="appendCharacter('1')" class="btn text-2xl bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">1</button>
+            <button onclick="appendCharacter('2')" class="btn text-2xl bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">2</button>
+            <button onclick="appendCharacter('3')" class="btn text-2xl bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">3</button>
+            <button onclick="calculateResult()" class="btn text-2xl bg-blue-500 hover:bg-blue-600 text-white font-bold py-4 rounded-lg" style="grid-row: span 2;">=</button>
+
+            <button onclick="appendCharacter('0')" class="btn text-2xl bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg col-span-2">0</button>
+            <button onclick="appendCharacter('.')" class="btn text-2xl bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 text-gray-800 dark:text-gray-200 font-bold py-4 rounded-lg">.</button>
+        </div>
+    </div>
+
+    <script>
+        const display = document.getElementById('display');
+        let currentExpression = '';
+        let resultCalculated = false;
+
+        function appendCharacter(char) {
+            if (display.innerText === '0' || resultCalculated) {
+                if (char === '.') {
+                    display.innerText = '0.';
+                } else {
+                    display.innerText = char;
+                }
+                resultCalculated = false;
+            } else {
+                const lastNumber = display.innerText.split(/[\+\-\*\/]/).pop();
+                if (char === '.' && lastNumber.includes('.')) {
+                    return;
+                }
+                display.innerText += char;
+            }
+        }
+
+        function clearDisplay() {
+            display.innerText = '0';
+            currentExpression = '';
+        }
+        
+        function deleteLast() {
+            if (resultCalculated) {
+                clearDisplay();
+                return;
+            }
+            let currentText = display.innerText;
+            if (currentText.length > 1) {
+                display.innerText = currentText.slice(0, -1);
+            } else {
+                display.innerText = '0';
+            }
+        }
+
+        function calculateResult() {
+            currentExpression = display.innerText;
+            
+            const lastChar = currentExpression.slice(-1);
+            if (['+', '-', '*', '/'].includes(lastChar)) {
+                return;
+            }
+
+            try {
+                let result = eval(currentExpression);
+                result = parseFloat(result.toPrecision(12));
+                display.innerText = result;
+                resultCalculated = true;
+            } catch (error) {
+                display.innerText = 'Error';
+                resultCalculated = true;
+            }
+        }
+    </script>
+</body>
+</html>

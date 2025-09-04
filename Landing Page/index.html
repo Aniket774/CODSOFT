@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova - Launch Your Ideas</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .bg-pattern {
+            background-color: #0f172a;
+            background-image: radial-gradient(circle at 1px 1px, #334155 1px, transparent 0);
+            background-size: 2rem 2rem;
+        }
+    </style>
+</head>
+<body class="bg-slate-900 text-white antialiased">
+
+    <header class="sticky top-0 z-50 bg-slate-900/70 backdrop-blur-lg border-b border-slate-700">
+        <nav class="container mx-auto flex items-center justify-between p-4">
+            <div class="flex items-center space-x-2">
+                <svg class="h-8 w-8 text-sky-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-3.152a.563.563 0 00-.652 0l-4.725 3.152a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z" />
+                </svg>
+                <span class="text-2xl font-bold text-white">Nova</span>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-8">
+                <a href="#" class="text-slate-300 hover:text-sky-400 transition-colors duration-300">Features</a>
+                <a href="#" class="text-slate-300 hover:text-sky-400 transition-colors duration-300">Pricing</a>
+                <a href="#" class="text-slate-300 hover:text-sky-400 transition-colors duration-300">About</a>
+                <a href="#" class="text-slate-300 hover:text-sky-400 transition-colors duration-300">Contact</a>
+            </div>
+            
+            <a href="#" class="hidden md:inline-block bg-sky-500 hover:bg-sky-600 text-white font-semibold px-5 py-2 rounded-lg shadow-lg transition-transform transform hover:scale-105 duration-300">
+                Get Started
+            </a>
+
+            <button class="md:hidden text-white">
+                <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <section class="bg-pattern py-20 sm:py-24 lg:py-32">
+            <div class="container mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="text-center lg:text-left">
+                    <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight mb-6">
+                        Launch Your Ideas into the <span class="text-transparent bg-clip-text bg-gradient-to-r from-sky-400 to-blue-500">Stratosphere</span>
+                    </h1>
+                    <p class="text-lg md:text-xl text-slate-400 mb-8 max-w-xl mx-auto lg:mx-0">
+                        Nova provides the ultimate platform to build, manage, and scale your digital projects seamlessly. Focus on your vision, we'll handle the rest.
+                    </p>
+                    <div class="flex justify-center lg:justify-start space-x-4">
+                        <a href="#" class="bg-sky-500 hover:bg-sky-600 text-white font-semibold px-8 py-3 rounded-lg shadow-lg transition-transform transform hover:scale-105 duration-300">
+                            Start Free Trial
+                        </a>
+                        <a href="#" class="bg-slate-700 hover:bg-slate-600 text-white font-semibold px-8 py-3 rounded-lg shadow-lg transition-transform transform hover:scale-105 duration-300">
+                            Learn More
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="flex justify-center">
+                    <img src="https://placehold.co/500x400/1e293b/94a3b8?text=Nova+Dashboard" 
+                         onerror="this.onerror=null;this.src='https://placehold.co/500x400/1e293b/94a3b8?text=Image+Not+Found';"
+                         alt="Nova platform dashboard illustration" 
+                         class="rounded-2xl shadow-2xl border-4 border-slate-800 transform hover:scale-105 transition-transform duration-500">
+                </div>
+            </div>
+        </section>
+
+        <section class="py-20 sm:py-24">
+            <div class="container mx-auto px-4">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-4xl font-bold text-white">Everything You Need to Succeed</h2>
+                    <p class="text-lg text-slate-400 mt-4 max-w-2xl mx-auto">
+                        A powerful suite of tools designed for performance, collaboration, and growth.
+                    </p>
+                </div>
+                
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-slate-800 p-8 rounded-xl border border-slate-700 hover:border-sky-500 transition-all duration-300">
+                        <div class="bg-sky-500/10 text-sky-400 rounded-lg w-12 h-12 flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z" /></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Blazing Fast</h3>
+                        <p class="text-slate-400">Our infrastructure is optimized for speed, ensuring your projects load instantly, every time.</p>
+                    </div>
+                    
+                    <div class="bg-slate-800 p-8 rounded-xl border border-slate-700 hover:border-sky-500 transition-all duration-300">
+                        <div class="bg-sky-500/10 text-sky-400 rounded-lg w-12 h-12 flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.286zm0 13.036h.008v.008h-.008v-.008z" /></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Ironclad Security</h3>
+                        <p class="text-slate-400">With state-of-the-art security measures, your data is always protected and secure.</p>
+                    </div>
+                    
+                    <div class="bg-slate-800 p-8 rounded-xl border border-slate-700 hover:border-sky-500 transition-all duration-300">
+                        <div class="bg-sky-500/10 text-sky-400 rounded-lg w-12 h-12 flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m-7.5-2.962a3.75 3.75 0 015.25 0m-5.25 0a3.75 3.75 0 00-5.25 0M3 13.5a9 9 0 0118 0v2.25de5.25-3.75s-1.68-2.25-5.25-2.25-5.25 2.25-5.25 2.25S3.75 15.75 3 18.75m15-5.25a3.75 3.75 0 00-5.25 0" /></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Team Collaboration</h3>
+                        <p class="text-slate-400">Easily manage your team, assign roles, and collaborate in real-time on any project.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="bg-slate-800/50 py-20 sm:py-24">
+            <div class="container mx-auto px-4 text-center">
+                <img src="Aniket_1.jpg" alt="Avatar of Aniket" class="w-24 h-24 rounded-full mx-auto mb-6 border-4 border-slate-700">
+                <blockquote class="max-w-3xl mx-auto">
+                    <p class="text-2xl italic text-white leading-relaxed">
+                        "Nova has completely transformed our workflow. We're launching products faster than ever before. It's an essential tool for any modern development team."
+                    </p>
+                </blockquote>
+                <cite class="block mt-6 font-bold text-white text-lg">
+                    Aniket
+                    <span class="block text-sm font-normal text-slate-400">CEO, Tech Innovators Inc.</span>
+                </cite>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 border-t border-slate-800">
+        <div class="container mx-auto px-4 py-16">
+            <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-8">
+                <div class="col-span-2 lg:col-span-1">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <svg class="h-8 w-8 text-sky-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                           <path stroke-linecap="round" stroke-linejoin="round" d="M11.48 3.499a.562.562 0 011.04 0l2.125 5.111a.563.563 0 00.475.345l5.518.442c.499.04.701.663.321.988l-4.204 3.602a.563.563 0 00-.182.557l1.285 5.385a.562.562 0 01-.84.61l-4.725-3.152a.563.563 0 00-.652 0l-4.725 3.152a.562.562 0 01-.84-.61l1.285-5.386a.562.562 0 00-.182-.557l-4.204-3.602a.563.563 0 01.321-.988l5.518-.442a.563.563 0 00.475-.345L11.48 3.5z" />
+                        </svg>
+                        <span class="text-2xl font-bold text-white">Nova</span>
+                    </div>
+                    <p class="text-slate-400">Launch your ideas.</p>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Product</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-slate-400 hover:text-sky-400 transition-colors">Features</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-sky-400 transition-colors">Pricing</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-sky-400 transition-colors">Updates</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-sky-400 transition-colors">API</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Company</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-slate-400 hover:text-sky-400 transition-colors">About</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-sky-400 transition-colors">Blog</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-sky-400 transition-colors">Careers</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-sky-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Legal</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-slate-400 hover:text-sky-400 transition-colors">Privacy</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-sky-400 transition-colors">Terms</a></li>
+                        <li><a href="#" class="text-slate-400 hover:text-sky-400 transition-colors">Licenses</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-span-2 md:col-span-4 lg:col-span-1">
+                    <h4 class="font-semibold text-white mb-4">Follow Us</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-slate-400 hover:text-sky-400 transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.71v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84" /></svg>
+                        </a>
+                        <a href="#" class="text-slate-400 hover:text-sky-400 transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12c0-5.523-4.477-10-10-10z" clip-rule="evenodd" /></svg>
+                        </a>
+                        <a href="#" class="text-slate-400 hover:text-sky-400 transition-colors">
+                            <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C8.74 0 8.333.015 7.053.072 5.775.132 4.905.333 4.14.63c-.789.306-1.459.717-2.126 1.384S.935 3.35.63 4.14C.333 4.905.131 5.775.072 7.053.012 8.333 0 8.74 0 12s.015 3.667.072 4.947c.06 1.277.261 2.148.558 2.913.306.788.717 1.459 1.384 2.126.667.666 1.336 1.079 2.126 1.384.766.296 1.636.499 2.913.558C8.333 23.988 8.74 24 12 24s3.667-.015 4.947-.072c1.277-.06 2.148-.262 2.913-.558.788-.306 1.459-.718 2.126-1.384.666-.667 1.079-1.335 1.384-2.126.296-.765.499-1.636.558-2.913.06-1.28.072-1.687.072-4.947s-.015-3.667-.072-4.947c-.06-1.277-.262-2.149-.558-2.913-.306-.789-.718-1.459-1.384-2.126C21.314.935 20.644.523 19.854.228 19.09.08 18.22.059 16.947.01 15.667 0 15.26 0 12 0zm0 2.16c3.203 0 3.585.016 4.85.071 1.17.055 1.805.249 2.227.415.562.217.96.477 1.382.896.419.42.679.819.896 1.381.164.422.36 1.057.413 2.227.057 1.266.07 1.646.07 4.85s-.015 3.585-.074 4.85c-.056 1.17-.249 1.805-.413 2.227-.217.562-.477.96-.896 1.382-.42.419-.82.679-1.38.896-.423.164-1.057.36-2.227.413-1.266.057-1.646.07-4.85.07s-3.585-.015-4.85-.074c-1.17-.056-1.805-.249-2.227-.413-.562-.217-.96-.477-1.382-.896-.419-.42-.679-.82-1.381-.896-.164-.423-.36-1.057-.413-2.227-.057-1.266-.07-1.646-.07-4.85s.015-3.585.074-4.85c.056-1.17.249-1.805.413-2.227.217-.562.477.96.896-1.382.42-.419.819-.679 1.381-.896.423-.164 1.057-.36 2.227-.413C8.415 2.175 8.797 2.16 12 2.16zm0 5.482A4.358 4.358 0 1012 16.3a4.358 4.358 0 000-8.638zM12 14.2a2.2 2.2 0 110-4.4 2.2 2.2 0 010 4.4zm6.406-7.184a1.2 1.2 0 100-2.4 1.2 1.2 0 000 2.4z" /></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-12 pt-8 border-t border-slate-800 text-center text-slate-500">
+                <p>&copy; 2025 Nova, Inc. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aniket Mohan - Personal Portfolio</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .fade-in-section {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+        }
+        .fade-in-section.is-visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800">
+
+    <header class="bg-white/80 backdrop-blur-lg sticky top-0 z-50 border-b border-slate-200">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-slate-900">Aniket Mohan</a>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="#about" class="text-slate-600 hover:text-indigo-600 transition-colors">About</a>
+                <a href="#skills" class="text-slate-600 hover:text-indigo-600 transition-colors">Skills</a>
+                <a href="#projects" class="text-slate-600 hover:text-indigo-600 transition-colors">Projects</a>
+                <a href="#contact" class="bg-indigo-600 text-white px-4 py-2 rounded-lg hover:bg-indigo-700 transition-colors">Contact</a>
+            </div>
+            <button id="mobile-menu-button" class="md:hidden text-slate-800">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4">
+            <a href="#about" class="block py-2 text-slate-600 hover:text-indigo-600">About</a>
+            <a href="#skills" class="block py-2 text-slate-600 hover:text-indigo-600">Skills</a>
+            <a href="#projects" class="block py-2 text-slate-600 hover:text-indigo-600">Projects</a>
+            <a href="#contact" class="block mt-2 bg-indigo-600 text-white text-center px-4 py-2 rounded-lg hover:bg-indigo-700">Contact</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6">
+
+        <section id="hero" class="text-center py-20 md:py-32">
+            <h1 class="text-4xl md:text-6xl font-bold text-slate-900 mb-4">Creative Developer & Designer</h1>
+            <p class="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto">I build beautiful, responsive, and user-friendly websites that solve real-world problems.</p>
+        </section>
+
+        <section id="about" class="py-20 fade-in-section">
+            <div class="grid md:grid-cols-3 gap-12 items-center">
+                <div class="md:col-span-1 flex justify-center">
+                    <img src="Aniket_1.jpg" 
+                         alt="A portrait of Aniket Mohan" 
+                         class="rounded-full w-48 h-48 md:w-64 md:h-64 object-cover border-8 border-white shadow-lg">
+                </div>
+                <div class="md:col-span-2">
+                    <h2 class="text-3xl font-bold text-slate-900 mb-4">About Me</h2>
+                    <p class="text-slate-600 mb-4">
+                        Hello! I'm Aniket, a passionate web developer with a knack for creating elegant solutions in the least amount of time. I have experience with front-end and back-end technologies, specializing in creating dynamic and engaging user interfaces.
+                    </p>
+                    <p class="text-slate-600">
+                        My goal is to always build products that provide pixel-perfect, performant experiences. I'm a lifelong learner, always excited to pick up new skills and technologies.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" class="py-20 fade-in-section">
+            <h2 class="text-3xl font-bold text-center text-slate-900 mb-12">My Skills</h2>
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="bg-white text-slate-700 font-medium py-2 px-4 rounded-lg shadow-sm">HTML5</span>
+                <span class="bg-white text-slate-700 font-medium py-2 px-4 rounded-lg shadow-sm">CSS3 & Tailwind</span>
+                <span class="bg-white text-slate-700 font-medium py-2 px-4 rounded-lg shadow-sm">JavaScript (ES6+)</span>
+                <span class="bg-white text-slate-700 font-medium py-2 px-4 rounded-lg shadow-sm">React</span>
+                <span class="bg-white text-slate-700 font-medium py-2 px-4 rounded-lg shadow-sm">Node.js</span>
+                <span class="bg-white text-slate-700 font-medium py-2 px-4 rounded-lg shadow-sm">UI/UX Design</span>
+                <span class="bg-white text-slate-700 font-medium py-2 px-4 rounded-lg shadow-sm">Responsive Design</span>
+                <span class="bg-white text-slate-700 font-medium py-2 px-4 rounded-lg shadow-sm">Git & GitHub</span>
+            </div>
+        </section>
+
+        <section id="projects" class="py-20 fade-in-section">
+            <h2 class="text-3xl font-bold text-center text-slate-900 mb-12">My Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/94a3b8/ffffff?text=Project+1" alt="Project 1 Screenshot" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">E-commerce Platform</h3>
+                        <p class="text-slate-600 mb-4">A full-featured e-commerce site built with React and Node.js, including payment gateway integration.</p>
+                        <a href="#" class="text-indigo-600 font-semibold hover:underline">View Project &rarr;</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/64748b/ffffff?text=Project+2" alt="Project 2 Screenshot" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Task Management App</h3>
+                        <p class="text-slate-600 mb-4">A sleek and intuitive task manager to help users stay organized, built with Vue.js and Firebase.</p>
+                        <a href="#" class="text-indigo-600 font-semibold hover:underline">View Project &rarr;</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-lg overflow-hidden transform hover:-translate-y-2 transition-transform duration-300">
+                    <img src="https://placehold.co/600x400/475569/ffffff?text=Project+3" alt="Project 3 Screenshot" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">Portfolio Website Template</h3>
+                        <p class="text-slate-600 mb-4">A responsive and customizable portfolio template created with HTML, CSS, and vanilla JavaScript.</p>
+                        <a href="#" class="text-indigo-600 font-semibold hover:underline">View Project &rarr;</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="resume" class="py-20 text-center fade-in-section">
+             <h2 class="text-3xl font-bold text-slate-900 mb-4">My Resume</h2>
+             <p class="text-slate-600 max-w-xl mx-auto mb-8">Feel free to download my resume to learn more about my professional experience and qualifications.</p>
+             <a href="https://drive.google.com/file/d/1LcGAMtQVI1_oLA-yY2Nr7RhpB76Lc0dK/view?usp=drivesdk" download class="bg-indigo-600 text-white px-8 py-3 rounded-lg font-semibold hover:bg-indigo-700 transition-colors text-lg">
+                Download Resume
+             </a>
+        </section>
+        
+    </main>
+
+    <footer id="contact" class="bg-slate-800 text-white">
+        <div class="container mx-auto px-6 py-12">
+            <div class="text-center">
+                <h2 class="text-3xl font-bold mb-4">Get In Touch</h2>
+                <p class="text-slate-300 mb-8 max-w-xl mx-auto">I'm currently open to new opportunities. If you have a project in mind or just want to say hi, my inbox is always open.</p>
+                <a href="mailto:aniketchaudhary774@gmail.com" class="text-lg bg-indigo-500 text-white px-6 py-3 rounded-lg hover:bg-indigo-600 transition-colors">aniketchaudhary774@gmail.com</a>
+            </div>
+            
+            <div class="flex justify-center space-x-6 mt-10">
+                <a href="https://github.com/Aniket774" class="text-slate-400 hover:text-white transition-colors">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12.013c0 4.418 2.865 8.167 6.839 9.49.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.378.203 2.398.1 2.651.64.7 1.03 1.595 1.03 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12.013C22 6.477 17.523 2 12 2z" clip-rule="evenodd" /></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/aniket-mohan-810028257?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" class="text-slate-400 hover:text-white transition-colors">
+                    <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M16.338 16.338H13.67V12.16c0-.995-.017-2.277-1.387-2.277-1.39 0-1.601 1.086-1.601 2.206v4.248H8.014V8.588h2.559v1.174h.037c.356-.675 1.227-1.387 2.526-1.387 2.703 0 3.203 1.778 3.203 4.092v4.711zM5.005 6.575a1.548 1.548 0 11-.003-3.096 1.548 1.548 0 01.003 3.096zm-1.48 9.763H6.49v-8.59H3.525v8.59zM17.625 2H6.375A4.375 4.375 0 002 6.375v11.25A4.375 4.375 0 006.375 22h11.25A4.375 4.375 0 0022 17.625V6.375A4.375 4.375 0 0017.625 2z" clip-rule="evenodd" /></svg>
+                </a>
+            </div>
+            
+            <div class="border-t border-slate-700 mt-10 pt-6 text-center text-slate-400">
+                <p>&copy; 2025 Aniket Mohan. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        const sections = document.querySelectorAll('.fade-in-section');
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        sections.forEach(section => {
+            observer.observe(section);
+        });
+    </script>
+</body>
+</html>
